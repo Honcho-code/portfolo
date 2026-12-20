@@ -13,3 +13,5 @@ Today I am a co-founder of Glamlens, a pre-launch e-commerce platform, where I l
 
 
 I am seeking a full-time software engineering role as my primary commitment, with Glamlens continuing on the side.
+
+Check my portfolo https://rapheal-clinton.vercel.app
