@@ -14,7 +14,7 @@ const Work = () => {
           imgSrc: '/images/dualsub.png',
           title: 'Dual Sub (subscription shared between multiple users)',
           subTitle: "Next.js 14, MongoDB, Paystack — subscription reseller platform rebuilt from an Express/MongoDB backend into a Next.js App Router application. Built a multi-step checkout flow, integrated Paystack payments, and designed and seeded a MongoDB Atlas database for production use.",
-          tags: ['Web-design', 'Development', "Real estate", "Subscription", "Payment"],
+          tags: ['Web-design', 'Development', "Subscription", "Payment"],
           projectLink: ' https://dualsub-nine.vercel.app/',
         },
         {
